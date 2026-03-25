@@ -1,0 +1,41 @@
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    padding-top: 40px;
+        }
+
+.todo-box {
+    background-color: white;
+    width: 400px;
+    border: 1px  #ccc; 
+    padding: 20px;
+        }
+
+h2 {
+    margin-top: 0;
+    color: #333;
+        }
+
+.my-list {
+    list-style-type: none; 
+    margin: 0;
+    padding: 0;
+        }
+
+.my-list li {
+    padding: 10px;
+    margin-bottom: 2px;     
+    align-items: center; 
+        }
+.row-light {
+    background-color: #add8e6; 
+        }
+.row-dark {
+    background-color: #90cedf; 
+        }
+
+.row-checked {
+    background-color: #e0e0e0; 
+    text-decoration: line-through; 
+    color: #555;
+        }
